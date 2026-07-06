@@ -1,0 +1,2370 @@
+{
+  "updated_at": "2026-07-03T15:40:00-03:00",
+  "period": "last_7d",
+  "period_label": "24 jun - 30 jun 2026",
+  "accounts": [
+    {
+      "name": "South Neumáticos",
+      "currency": "USD",
+      "primary_campaign": "PR MAR - CABA - Interacción WhatsApp - Minorista - Junio",
+      "spend": 415.65,
+      "result_label": "Conversaciones de WhatsApp",
+      "result_value": 1191,
+      "secondary_results": [],
+      "cost_per_result": 0.35,
+      "campaigns": [
+        {
+          "campaign_id": "120243785407570258",
+          "name": "PR MAR - CABA - INTERACCIÓN - WHATSAPP - MINORISTA - JUNIO",
+          "result_label": "Conversaciones de WhatsApp",
+          "result_value": 268,
+          "spend": 101.55,
+          "ads": [
+            {
+              "name": "5 ADS- C1 - MINORISTAS - 8/6/26",
+              "spend": 58.2,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 158,
+              "cost_per_result": 0.37,
+              "flagged": false
+            },
+            {
+              "name": "4 ADS- C1 - MINORISTAS - 8/6/26",
+              "spend": 24.36,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 65,
+              "cost_per_result": 0.37,
+              "flagged": false
+            },
+            {
+              "name": "8 ADS- REEL- C1 - MINORISTAS - 22/6/26 - Copia",
+              "spend": 4.34,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 13,
+              "cost_per_result": 0.33,
+              "flagged": false
+            },
+            {
+              "name": "8 ADS- REEL- C1 - MINORISTAS - 22/6/26 - Copia",
+              "spend": 1.06,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 2,
+              "cost_per_result": 0.53,
+              "flagged": false
+            },
+            {
+              "name": "8 ADS- REEL- C1 - MINORISTAS - 22/6/26",
+              "spend": 1.0,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 3,
+              "cost_per_result": 0.33,
+              "flagged": false
+            },
+            {
+              "name": "7 ADS- C1 -reel orgánico - Copia",
+              "spend": 0.85,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 4,
+              "cost_per_result": 0.21,
+              "flagged": false
+            },
+            {
+              "name": "3 ADS- C1 - MINORISTAS - 8/6/26",
+              "spend": 0.36,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 1,
+              "cost_per_result": 0.36,
+              "flagged": false
+            },
+            {
+              "name": "3 ADS- C1 - MINORISTAS - 8/6/26",
+              "spend": 0.23,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "5 ADS- C1 - MINORISTAS - 8/6/26",
+              "spend": 0.2,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "7 ADS- C1 - Reel orgánico",
+              "spend": 0.13,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "4 ADS- C1 - MINORISTAS - 8/6/26",
+              "spend": 0.09,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "4 ADS- C1 - MINORISTAS - 8/6/26",
+              "spend": 0.04,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "6 ADS- C1 - CARGA Y CAMIONETA - ENERO - Copia",
+              "spend": 0.03,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "3 ADS- C1 -CARGA Y CAMIONETA- 8/6/26",
+              "spend": 0.02,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            }
+          ],
+          "flagged_count": 7,
+          "benchmark_cost_per_result": 0.57,
+          "monthly_trend": [
+            {
+              "month": "Jun",
+              "cost": 0.57
+            }
+          ]
+        },
+        {
+          "campaign_id": "120242178914230258",
+          "name": "PR MAR - CAÑUELAS- WHATSAPP - MINORISTA- 10 DIARIOS",
+          "result_label": "Conversaciones de WhatsApp",
+          "result_value": 132,
+          "spend": 68.71,
+          "ads": [
+            {
+              "name": "5 ADS- C1 - MINORISTAS -26/5",
+              "spend": 68.54,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 132,
+              "cost_per_result": 0.52,
+              "flagged": false
+            },
+            {
+              "name": "3 ADS- C1 - CAMIONETA",
+              "spend": 0.17,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            }
+          ],
+          "flagged_count": 1,
+          "benchmark_cost_per_result": 0.55,
+          "monthly_trend": [
+            {
+              "month": "May",
+              "cost": 0.57
+            },
+            {
+              "month": "Jun",
+              "cost": 0.53
+            }
+          ]
+        },
+        {
+          "campaign_id": "120233333983020258",
+          "name": "PR MAR - INTERACCIÓN - WHATSAPP - MINORISTA -CAPITAL Y ZONA SUR, NORTE Y OESTE - NOVIEMBRE",
+          "result_label": "Conversaciones de WhatsApp",
+          "result_value": 238,
+          "spend": 70.34,
+          "ads": [
+            {
+              "name": "1 ADS- C1 - MINORISTAS - Copia",
+              "spend": 26.98,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 115,
+              "cost_per_result": 0.23,
+              "flagged": false
+            },
+            {
+              "name": "22 ADS- C1 - MINORISTAS - 18/5/26 - Copia",
+              "spend": 16.12,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 45,
+              "cost_per_result": 0.36,
+              "flagged": true
+            },
+            {
+              "name": "24 ADS- C1 - MINORISTAS -26/5/26",
+              "spend": 8.56,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 25,
+              "cost_per_result": 0.34,
+              "flagged": true
+            },
+            {
+              "name": "22 ADS- C1 - MINORISTAS - 18/5/26 - Copia",
+              "spend": 4.9,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 13,
+              "cost_per_result": 0.38,
+              "flagged": true
+            },
+            {
+              "name": "23 ADS- C1 - MINORISTAS - 18/5/26 - Copia",
+              "spend": 3.8,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 12,
+              "cost_per_result": 0.32,
+              "flagged": false
+            },
+            {
+              "name": "7 ADS- C1 - MINORISTAS",
+              "spend": 3.7,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 9,
+              "cost_per_result": 0.41,
+              "flagged": true
+            },
+            {
+              "name": "21 ADS- C1 - MINORISTAS - 27/04",
+              "spend": 3.2,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 11,
+              "cost_per_result": 0.29,
+              "flagged": false
+            },
+            {
+              "name": "23 ADS- C1 - MINORISTAS - 18/5/26",
+              "spend": 1.13,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 3,
+              "cost_per_result": 0.38,
+              "flagged": true
+            },
+            {
+              "name": "13 ADS- C1 - MINORISTAS - 1/12 - Copia",
+              "spend": 0.5,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 3,
+              "cost_per_result": 0.17,
+              "flagged": false
+            },
+            {
+              "name": "15 ADS- C1 - MINORISTAS - 26/01",
+              "spend": 0.45,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "16 ADS- C1 - MINORISTAS - 26/01",
+              "spend": 0.44,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 2,
+              "cost_per_result": 0.22,
+              "flagged": false
+            },
+            {
+              "name": "15 ADS- C1 - promo diciembre -3/12",
+              "spend": 0.31,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "11 ADS- C1 -promo diciembre - 3/12",
+              "spend": 0.25,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            }
+          ],
+          "flagged_count": 8,
+          "benchmark_cost_per_result": 0.33,
+          "monthly_trend": [
+            {
+              "month": "Feb",
+              "cost": 0.32
+            },
+            {
+              "month": "Mar",
+              "cost": 0.25
+            },
+            {
+              "month": "Abr",
+              "cost": 0.41
+            },
+            {
+              "month": "May",
+              "cost": 0.34
+            },
+            {
+              "month": "Jun",
+              "cost": 0.34
+            }
+          ]
+        },
+        {
+          "campaign_id": "120233226973890258",
+          "name": "PR MAR - INTERACCIÓN - WHATSAPP - MINORISTA -CAPITAL Y ZONA SUR, NORTE Y OESTE - Copia",
+          "result_label": "Conversaciones de WhatsApp",
+          "result_value": 212,
+          "spend": 71.16,
+          "ads": [
+            {
+              "name": "14 ADS- C1 - MINORISTAS - 18/5/26 - Copia",
+              "spend": 26.54,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 67,
+              "cost_per_result": 0.4,
+              "flagged": true
+            },
+            {
+              "name": "1 ADS- C1 - MINORISTAS",
+              "spend": 11.07,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 41,
+              "cost_per_result": 0.27,
+              "flagged": false
+            },
+            {
+              "name": "14 ADS- C1 - MINORISTAS - 18/5/26 - Copia",
+              "spend": 10.26,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 32,
+              "cost_per_result": 0.32,
+              "flagged": false
+            },
+            {
+              "name": "13 ADS- C1 -oferta MARZO - Copia",
+              "spend": 9.94,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 36,
+              "cost_per_result": 0.28,
+              "flagged": false
+            },
+            {
+              "name": "1 ADS- C1 -CARGA Y CAMIONETA- ENERO 26 - Copia",
+              "spend": 4.76,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 15,
+              "cost_per_result": 0.32,
+              "flagged": false
+            },
+            {
+              "name": "14 ADS- C1 - MINORISTAS - 18/5/26",
+              "spend": 4.56,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 12,
+              "cost_per_result": 0.38,
+              "flagged": true
+            },
+            {
+              "name": "1 ADS- C1 - MINORISTAS - Copia",
+              "spend": 1.48,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 2,
+              "cost_per_result": 0.74,
+              "flagged": true
+            },
+            {
+              "name": "10 ADS- C1 - CARGA Y CAMIONETA - ENERO",
+              "spend": 1.4,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 3,
+              "cost_per_result": 0.47,
+              "flagged": true
+            },
+            {
+              "name": "1 ADS- C1 - MINORISTAS - ENERO - Copia",
+              "spend": 0.56,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 2,
+              "cost_per_result": 0.28,
+              "flagged": false
+            },
+            {
+              "name": "6 ADS- C1 - MINORISTAS",
+              "spend": 0.25,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 1,
+              "cost_per_result": 0.25,
+              "flagged": false
+            },
+            {
+              "name": "14 ADS- C1 -CARGA Y CAMIONETA- 27/4/26",
+              "spend": 0.16,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "15 ADS- C1 - MINORISTAS - 18/5/26 - Copia",
+              "spend": 0.12,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "15 ADS- C1 - MINORISTAS - 18/5/26",
+              "spend": 0.03,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "15 ADS- C1 - MINORISTAS - 18/5/26 - Copia",
+              "spend": 0.03,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 1,
+              "cost_per_result": 0.03,
+              "flagged": false
+            }
+          ],
+          "flagged_count": 7,
+          "benchmark_cost_per_result": 0.33,
+          "monthly_trend": [
+            {
+              "month": "Feb",
+              "cost": 0.32
+            },
+            {
+              "month": "Mar",
+              "cost": 0.25
+            },
+            {
+              "month": "Abr",
+              "cost": 0.41
+            },
+            {
+              "month": "May",
+              "cost": 0.34
+            },
+            {
+              "month": "Jun",
+              "cost": 0.34
+            }
+          ]
+        },
+        {
+          "campaign_id": "120230853971080258",
+          "name": "PR MAR - INTERACCIÓN - WHATSAPP - MINORISTA -CAPITAL Y ZONA SUR, NORTE Y OESTE",
+          "result_label": "Conversaciones de WhatsApp",
+          "result_value": 178,
+          "spend": 55.52,
+          "ads": [
+            {
+              "name": "12 ADS- C1 - MINORISTAS - 5/02",
+              "spend": 13.45,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 44,
+              "cost_per_result": 0.31,
+              "flagged": false
+            },
+            {
+              "name": "15 ADS- C1 - MINORISTAS -18/5/26 - Copia",
+              "spend": 11.39,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 30,
+              "cost_per_result": 0.38,
+              "flagged": true
+            },
+            {
+              "name": "13 ADS- C1 -oferta MARZO",
+              "spend": 8.82,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 28,
+              "cost_per_result": 0.32,
+              "flagged": false
+            },
+            {
+              "name": "15 ADS- C1 - MINORISTAS -18/5/26 - Copia",
+              "spend": 5.44,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 16,
+              "cost_per_result": 0.34,
+              "flagged": true
+            },
+            {
+              "name": "15 ADS- C1 - MINORISTAS -18/5/26",
+              "spend": 5.08,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 19,
+              "cost_per_result": 0.27,
+              "flagged": false
+            },
+            {
+              "name": "12 ADS- C1 - MINORISTAS -13/02",
+              "spend": 3.48,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 10,
+              "cost_per_result": 0.35,
+              "flagged": true
+            },
+            {
+              "name": "13 ADS- C1 -oferta MARZO - Copia 2",
+              "spend": 3.05,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 15,
+              "cost_per_result": 0.2,
+              "flagged": false
+            },
+            {
+              "name": "16 ADS- C1 - MINORISTAS -18/5/26",
+              "spend": 2.83,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 12,
+              "cost_per_result": 0.24,
+              "flagged": false
+            },
+            {
+              "name": "1 ADS- C1 -CARGA Y CAMIONETA- ENERO 26",
+              "spend": 1.41,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 3,
+              "cost_per_result": 0.47,
+              "flagged": true
+            },
+            {
+              "name": "1 ADS- C1 - MINORISTAS - ENERO",
+              "spend": 0.45,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 1,
+              "cost_per_result": 0.45,
+              "flagged": true
+            },
+            {
+              "name": "13 ADS- C1 - MINORISTAS - DICIEMBRE",
+              "spend": 0.12,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            }
+          ],
+          "flagged_count": 6,
+          "benchmark_cost_per_result": 0.33,
+          "monthly_trend": [
+            {
+              "month": "Feb",
+              "cost": 0.32
+            },
+            {
+              "month": "Mar",
+              "cost": 0.25
+            },
+            {
+              "month": "Abr",
+              "cost": 0.41
+            },
+            {
+              "month": "May",
+              "cost": 0.34
+            },
+            {
+              "month": "Jun",
+              "cost": 0.34
+            }
+          ]
+        },
+        {
+          "campaign_id": "120230576297890258",
+          "name": "PR MAR - INTERACCIÓN - WHATSAPP - MINORISTA -2",
+          "result_label": "Conversaciones de WhatsApp",
+          "result_value": 163,
+          "spend": 48.37,
+          "ads": [
+            {
+              "name": "11 ADS- C1 - MINORISTAS - 5/02/26",
+              "spend": 26.59,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 98,
+              "cost_per_result": 0.27,
+              "flagged": false
+            },
+            {
+              "name": "14 ADS- C1 - MINORISTAS - 18/5/26 - Copia",
+              "spend": 8.18,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 26,
+              "cost_per_result": 0.31,
+              "flagged": false
+            },
+            {
+              "name": "5ADS- C1 - MINORISTAS - Octubre",
+              "spend": 4.62,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 13,
+              "cost_per_result": 0.36,
+              "flagged": true
+            },
+            {
+              "name": "14 ADS- C1 - MINORISTAS - 18/5/26",
+              "spend": 3.25,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 13,
+              "cost_per_result": 0.25,
+              "flagged": false
+            },
+            {
+              "name": "12 ADS- C1 - MINORISTAS - 13/02",
+              "spend": 2.78,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 5,
+              "cost_per_result": 0.56,
+              "flagged": true
+            },
+            {
+              "name": "15 ADS- C1 - MINORISTAS - 18/5/26",
+              "spend": 1.93,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 6,
+              "cost_per_result": 0.32,
+              "flagged": false
+            },
+            {
+              "name": "13 ADS- C1 - MINORISTAS -13/02",
+              "spend": 1.02,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 2,
+              "cost_per_result": 0.51,
+              "flagged": true
+            }
+          ],
+          "flagged_count": 3,
+          "benchmark_cost_per_result": 0.33,
+          "monthly_trend": [
+            {
+              "month": "Feb",
+              "cost": 0.32
+            },
+            {
+              "month": "Mar",
+              "cost": 0.25
+            },
+            {
+              "month": "Abr",
+              "cost": 0.41
+            },
+            {
+              "month": "May",
+              "cost": 0.34
+            },
+            {
+              "month": "Jun",
+              "cost": 0.34
+            }
+          ]
+        }
+      ],
+      "avg_cost_per_result": {
+        "Conversaciones de WhatsApp": 0.34
+      },
+      "reach": 31351,
+      "frequency": 1.69,
+      "unique_ctr": 3.76,
+      "top_age": "35-44",
+      "top_platform": "Facebook",
+      "video_avg_watch_seconds": 3,
+      "purchases": 0,
+      "roas": null,
+      "purchase_value": null,
+      "age_breakdown": [
+        {
+          "label": "35-44",
+          "reach": 9766
+        },
+        {
+          "label": "25-34",
+          "reach": 8004
+        },
+        {
+          "label": "45-54",
+          "reach": 7498
+        },
+        {
+          "label": "55-64",
+          "reach": 3597
+        },
+        {
+          "label": "65+",
+          "reach": 1595
+        },
+        {
+          "label": "18-24",
+          "reach": 1341
+        }
+      ],
+      "platform_breakdown": [
+        {
+          "label": "Facebook",
+          "reach": 22651
+        },
+        {
+          "label": "Instagram",
+          "reach": 9231
+        },
+        {
+          "label": "Whatsapp",
+          "reach": 1543
+        }
+      ],
+      "monthly_trend": [
+        {
+          "month": "Feb",
+          "cost": 0.32
+        },
+        {
+          "month": "Mar",
+          "cost": 0.25
+        },
+        {
+          "month": "Abr",
+          "cost": 0.41
+        },
+        {
+          "month": "May",
+          "cost": 0.34
+        },
+        {
+          "month": "Jun",
+          "cost": 0.34
+        }
+      ]
+    },
+    {
+      "name": "Confort Barign",
+      "currency": "ARS",
+      "primary_campaign": "02. WARM - PR MAR - Leads - ABO - TEL:0066",
+      "spend": 128349.26,
+      "result_label": "Conversaciones de WhatsApp",
+      "result_value": 151,
+      "secondary_results": [
+        {
+          "label": "Compras",
+          "value": 0
+        }
+      ],
+      "cost_per_result": 850.0,
+      "campaigns": [
+        {
+          "campaign_id": "120251474333570249",
+          "name": "02. WARM - PR MAR  - LEADS - ABO - TEL:0066",
+          "result_label": "Conversaciones de WhatsApp",
+          "result_value": 51,
+          "spend": 32852.1,
+          "ads": [
+            {
+              "name": "21 ADS   - C2 (PAS) - H1 - TERMOTANQUE  -JUNIO - Copia",
+              "spend": 28797.47,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 56,
+              "cost_per_result": 514.24,
+              "flagged": false
+            },
+            {
+              "name": "22 ADS- AIRE- C1 - H1  -JUNIO - Copia",
+              "spend": 9887.54,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 5,
+              "cost_per_result": 1977.51,
+              "flagged": false
+            },
+            {
+              "name": "22 ADS- TRICICLO  - C1 - H1  -JUNIO - Copia",
+              "spend": 4486.22,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 15,
+              "cost_per_result": 299.08,
+              "flagged": false
+            },
+            {
+              "name": "24 ADS - OFERTA PRODUCTOS  - C - H1  -JUNIO - Copia",
+              "spend": 485.81,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 1,
+              "cost_per_result": 485.81,
+              "flagged": false
+            }
+          ],
+          "flagged_count": 0
+        },
+        {
+          "campaign_id": "120243379362020249",
+          "name": "PR MAR - Ventas WEB - MARZO - ABO",
+          "result_label": "Compras",
+          "result_value": 0,
+          "spend": 34670.92,
+          "ads": [
+            {
+              "name": "ADS 1 - CATALOGO UNA SOLA IMAGEN",
+              "spend": 19078.0,
+              "result_label": "Compras",
+              "result_value": 1,
+              "cost_per_result": 19078.0,
+              "flagged": false
+            },
+            {
+              "name": "ADS 1 - CATALOGO PRESENTACIÓN",
+              "spend": 9315.11,
+              "result_label": "Compras",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "ADS 1 - CATALOGO PRESENTACIÓN",
+              "spend": 6766.67,
+              "result_label": "Compras",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "ADS 1 - CATALOGO UNA SOLA IMAGEN - Copia",
+              "spend": 1733.48,
+              "result_label": "Compras",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "ADS 1 - CATALOGO UNA SOLA IMAGEN",
+              "spend": 882.11,
+              "result_label": "Compras",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "ADS 2 -VIDEO AIRE ACONDICIONADO WEB- 20/3",
+              "spend": 18.29,
+              "result_label": "Compras",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "ADS 2 -VIDEO AIRE ACONDICIONADO WEB- 20/3 - Copia",
+              "spend": 6.47,
+              "result_label": "Compras",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            }
+          ],
+          "flagged_count": 6
+        },
+        {
+          "campaign_id": "120239873286750249",
+          "name": "01. COLD - PR MAR  - LEADS - ABO - TEL:0066",
+          "result_label": "Conversaciones de WhatsApp",
+          "result_value": 100,
+          "spend": 60826.24,
+          "ads": [
+            {
+              "name": "21 ADS   - C2 (PAS) - H1 - TERMOTANQUE  -JUNIO - Copia",
+              "spend": 27883.55,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 57,
+              "cost_per_result": 489.19,
+              "flagged": false
+            },
+            {
+              "name": "22 ADS- TRICICLO  - C1 - H1  -JUNIO - Copia",
+              "spend": 9755.35,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 40,
+              "cost_per_result": 243.88,
+              "flagged": false
+            },
+            {
+              "name": "22 ADS- AIRE- C1 - H1  -JUNIO - Copia",
+              "spend": 6200.21,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 7,
+              "cost_per_result": 885.74,
+              "flagged": false
+            },
+            {
+              "name": "24 ADS - OFERTA PRODUCTOS  - C - H1  -JUNIO - Copia",
+              "spend": 267.88,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            }
+          ],
+          "flagged_count": 1
+        }
+      ],
+      "avg_cost_per_result": {
+        "Conversaciones de WhatsApp": 3744.86,
+        "Compras": 19078.0
+      },
+      "reach": 4666,
+      "frequency": 1.74,
+      "unique_ctr": 5.36,
+      "top_age": "65+",
+      "top_platform": "Facebook",
+      "video_avg_watch_seconds": 6,
+      "purchases": 0,
+      "roas": null,
+      "purchase_value": null,
+      "age_breakdown": [
+        {
+          "label": "65+",
+          "reach": 1175
+        },
+        {
+          "label": "55-64",
+          "reach": 1145
+        },
+        {
+          "label": "45-54",
+          "reach": 1016
+        },
+        {
+          "label": "35-44",
+          "reach": 713
+        },
+        {
+          "label": "25-34",
+          "reach": 453
+        },
+        {
+          "label": "18-24",
+          "reach": 139
+        }
+      ],
+      "platform_breakdown": [
+        {
+          "label": "Facebook",
+          "reach": 4094
+        },
+        {
+          "label": "Instagram",
+          "reach": 685
+        }
+      ],
+      "monthly_trend": [
+        {
+          "month": "Feb",
+          "cost": 1090.47
+        },
+        {
+          "month": "Mar",
+          "cost": 1678.83
+        },
+        {
+          "month": "Abr",
+          "cost": 828.21
+        },
+        {
+          "month": "May",
+          "cost": 6028.51
+        },
+        {
+          "month": "Jun",
+          "cost": 9096.82
+        }
+      ]
+    },
+    {
+      "name": "Damiatony SRL",
+      "currency": "ARS",
+      "primary_campaign": "PR MAR - Interacción - $8000 - WhatsApp - ABO",
+      "spend": 55188.97,
+      "result_label": "Conversaciones de WhatsApp",
+      "result_value": 79,
+      "secondary_results": [],
+      "cost_per_result": 698.59,
+      "campaigns": [
+        {
+          "campaign_id": "120236927301830563",
+          "name": "PR MAR - INTERACCIÓN - $8000 - WHATSAPP - ABO",
+          "result_label": "Conversaciones de WhatsApp",
+          "result_value": 72,
+          "spend": 41785.17,
+          "ads": [
+            {
+              "name": "ads 14 - pizzería - orgánico - 22/6/26 - Copia",
+              "spend": 10535.54,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 15,
+              "cost_per_result": 702.37,
+              "flagged": true
+            },
+            {
+              "name": "ads 6 - pizzería - organico",
+              "spend": 9969.91,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 28,
+              "cost_per_result": 356.07,
+              "flagged": false
+            },
+            {
+              "name": "ads 15 - pizzería - orgánico - 22/6/26",
+              "spend": 9227.71,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 12,
+              "cost_per_result": 768.98,
+              "flagged": true
+            },
+            {
+              "name": "ads 6 - pizzería - organico",
+              "spend": 7310.78,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 17,
+              "cost_per_result": 430.05,
+              "flagged": false
+            },
+            {
+              "name": "ads 15 - pizzería - orgánico - 22/6/26 - Copia",
+              "spend": 2231.48,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 3,
+              "cost_per_result": 743.83,
+              "flagged": true
+            },
+            {
+              "name": "ads 12 - pizzería - organico - 18/5/26",
+              "spend": 1693.77,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 3,
+              "cost_per_result": 564.59,
+              "flagged": false
+            },
+            {
+              "name": "ads 7 - pizzería - 10/02",
+              "spend": 1375.31,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 4,
+              "cost_per_result": 343.83,
+              "flagged": false
+            },
+            {
+              "name": "ads 13 - pizzería - organico - 26/5/26",
+              "spend": 564.1,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 2,
+              "cost_per_result": 282.05,
+              "flagged": false
+            },
+            {
+              "name": "ads 14 - pizzería - orgánico - 22/6/26",
+              "spend": 176.55,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            }
+          ],
+          "flagged_count": 4
+        },
+        {
+          "campaign_id": "120237599009140563",
+          "name": "PR MAR - SEGUIDORES EN IG",
+          "result_label": "Conversaciones de WhatsApp",
+          "result_value": 7,
+          "spend": 13403.8,
+          "ads": [
+            {
+              "name": "15 ADS - ORGANICO -22/6/26",
+              "spend": 13172.38,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 7,
+              "cost_per_result": 1881.77,
+              "flagged": true
+            },
+            {
+              "name": "12 ADS - ORGANICO -26/5/26",
+              "spend": 233.2,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "14 ADS - ORGANICO -22/6/26",
+              "spend": 166.51,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "13 ADS - ORGANICO -26/5/26",
+              "spend": 77.73,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            }
+          ],
+          "flagged_count": 4
+        }
+      ],
+      "avg_cost_per_result": {
+        "Conversaciones de WhatsApp": 430.88
+      },
+      "reach": 8413,
+      "frequency": 1.93,
+      "unique_ctr": 3.14,
+      "top_age": "35-44",
+      "top_platform": "Facebook",
+      "video_avg_watch_seconds": 4,
+      "purchases": 0,
+      "roas": null,
+      "purchase_value": null,
+      "age_breakdown": [
+        {
+          "label": "35-44",
+          "reach": 2599
+        },
+        {
+          "label": "45-54",
+          "reach": 2482
+        },
+        {
+          "label": "25-34",
+          "reach": 1975
+        },
+        {
+          "label": "55-64",
+          "reach": 1185
+        },
+        {
+          "label": "65+",
+          "reach": 401
+        }
+      ],
+      "platform_breakdown": [
+        {
+          "label": "Facebook",
+          "reach": 5177
+        },
+        {
+          "label": "Instagram",
+          "reach": 2252
+        },
+        {
+          "label": "Whatsapp",
+          "reach": 1742
+        }
+      ],
+      "monthly_trend": [
+        {
+          "month": "Feb",
+          "cost": 345.9
+        },
+        {
+          "month": "Mar",
+          "cost": 343.18
+        },
+        {
+          "month": "Abr",
+          "cost": 477.28
+        },
+        {
+          "month": "May",
+          "cost": 488.56
+        },
+        {
+          "month": "Jun",
+          "cost": 499.49
+        }
+      ]
+    },
+    {
+      "name": "Defensores Tablada",
+      "currency": "ARS",
+      "primary_campaign": "PR MAR - Interacción WhatsApp - CBO - 26/02",
+      "spend": 79996.64,
+      "result_label": "Conversaciones de WhatsApp",
+      "result_value": 132,
+      "secondary_results": [],
+      "cost_per_result": 606.04,
+      "campaigns": [
+        {
+          "campaign_id": "120237796112600680",
+          "name": "PR MAR - INTERACCIÓN WHATSAPP - CBO - 26/02",
+          "result_label": "Conversaciones de WhatsApp",
+          "result_value": 132,
+          "spend": 79996.64,
+          "ads": [
+            {
+              "name": "1 ADS - ORGANICO - 9/3 - Copia",
+              "spend": 34367.3,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 59,
+              "cost_per_result": 582.5,
+              "flagged": true
+            },
+            {
+              "name": "6 ADS - estática - C1- H1 - 5/6/26",
+              "spend": 17620.88,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 32,
+              "cost_per_result": 550.65,
+              "flagged": true
+            },
+            {
+              "name": "5 ADS - estática - C1- H1 - 30/6/26",
+              "spend": 4385.39,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 3,
+              "cost_per_result": 1461.8,
+              "flagged": true
+            },
+            {
+              "name": "4 ADS - estática GIM ARTISTICO  -C2 - H1-- JUNIO",
+              "spend": 3897.91,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 21,
+              "cost_per_result": 185.61,
+              "flagged": false
+            },
+            {
+              "name": "4 ADS - ESTÁTICA -C2- H2 - JUNIO",
+              "spend": 2903.37,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 4,
+              "cost_per_result": 725.84,
+              "flagged": true
+            },
+            {
+              "name": "1 ADS - VIDEO - JUNIO",
+              "spend": 2755.26,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 6,
+              "cost_per_result": 459.21,
+              "flagged": false
+            },
+            {
+              "name": "5 ADS - ESTÁTICA -C2- H2 - JUNIO",
+              "spend": 1676.87,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 4,
+              "cost_per_result": 419.22,
+              "flagged": false
+            },
+            {
+              "name": "2 ADS - estática GIM ARTISTICO  -C2 - H1-- JUNIO",
+              "spend": 1165.61,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 2,
+              "cost_per_result": 582.8,
+              "flagged": true
+            },
+            {
+              "name": "1 ADS - ORGANICO -c2 - h1",
+              "spend": 140.69,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            }
+          ],
+          "flagged_count": 6,
+          "adsets": [
+            {
+              "name": "NAT - WPP - TEL: 8498 (JAVIER) - P: BOARD (HYM)-5 KM - S/ INT - Copia",
+              "spend": 35910.41,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 60,
+              "cost_per_result": 598.51,
+              "benchmark_cost_per_result": 508.3,
+              "monthly_trend": [
+                {
+                  "month": "Jun",
+                  "cost": 508.3
+                }
+              ],
+              "flagged": true
+            },
+            {
+              "name": "GIMNASIO- WPP - TEL:-0184 (SUPERÍ) - P: BOARD (HYM)-5 KM - S/ INT - 26/02",
+              "spend": 22609.49,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 35,
+              "cost_per_result": 645.99,
+              "benchmark_cost_per_result": 483.45,
+              "monthly_trend": [
+                {
+                  "month": "Mar",
+                  "cost": 473.62
+                },
+                {
+                  "month": "Jun",
+                  "cost": 493.28
+                }
+              ],
+              "flagged": true
+            },
+            {
+              "name": "GIM ARTISTICA- WPP - TEL:7766 (CROVARA) - P: BOARD (HYM)-5 KM - S/ INT",
+              "spend": 11132.56,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 32,
+              "cost_per_result": 347.89,
+              "benchmark_cost_per_result": 493.28,
+              "monthly_trend": [
+                {
+                  "month": "Jun",
+                  "cost": 493.28
+                }
+              ],
+              "flagged": false
+            },
+            {
+              "name": "TAEKONDO - WPP - TEL:7766 (CROVARA)   P: BOARD (HYM)-5 KM - S/ INT",
+              "spend": 10891.46,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 17,
+              "cost_per_result": 640.67,
+              "benchmark_cost_per_result": 575.97,
+              "monthly_trend": [
+                {
+                  "month": "Jun",
+                  "cost": 575.97
+                }
+              ],
+              "flagged": true
+            }
+          ],
+          "adsets_flagged_count": 3
+        }
+      ],
+      "avg_cost_per_result": {
+        "Conversaciones de WhatsApp": 524.98
+      },
+      "reach": 23719,
+      "frequency": 1.9,
+      "unique_ctr": 4.04,
+      "top_age": "35-44",
+      "top_platform": "Facebook",
+      "video_avg_watch_seconds": 3,
+      "purchases": 0,
+      "roas": null,
+      "purchase_value": null,
+      "age_breakdown": [
+        {
+          "label": "35-44",
+          "reach": 8773
+        },
+        {
+          "label": "25-34",
+          "reach": 7784
+        },
+        {
+          "label": "45-54",
+          "reach": 4223
+        },
+        {
+          "label": "55-64",
+          "reach": 1485
+        },
+        {
+          "label": "18-24",
+          "reach": 1103
+        },
+        {
+          "label": "65+",
+          "reach": 548
+        }
+      ],
+      "platform_breakdown": [
+        {
+          "label": "Facebook",
+          "reach": 19082
+        },
+        {
+          "label": "Instagram",
+          "reach": 6065
+        },
+        {
+          "label": "Whatsapp",
+          "reach": 365
+        }
+      ]
+    },
+    {
+      "name": "COMPLAQ",
+      "currency": "ARS",
+      "primary_campaign": "PR MAR - CP - B2B - Ofertas 1 - Form - ABO - 22/6/26",
+      "spend": 146245.72,
+      "result_label": "Leads",
+      "result_value": 107,
+      "secondary_results": [
+        {
+          "label": "Conversaciones de WhatsApp",
+          "value": 46
+        }
+      ],
+      "cost_per_result": 1366.78,
+      "campaigns": [
+        {
+          "campaign_id": "120248538950730329",
+          "name": "PR MAR - CP - B2B - OFERTAS 1 - FORM - ABO - 22/6/26",
+          "result_label": "Leads",
+          "result_value": 17,
+          "spend": 21345.85,
+          "ads": [
+            {
+              "name": "ADS 2 - OFERT 2 - C1 -H1 - 24/06",
+              "spend": 12582.36,
+              "result_label": "Leads",
+              "result_value": 7,
+              "cost_per_result": 1797.48,
+              "flagged": false
+            },
+            {
+              "name": "ADS 1 - OFERT 1 - C1 -H1 - 24/06",
+              "spend": 6939.62,
+              "result_label": "Leads",
+              "result_value": 9,
+              "cost_per_result": 771.07,
+              "flagged": false
+            },
+            {
+              "name": "ADS 3 -organico REEL - C1 -H1 - 24/06",
+              "spend": 1827.85,
+              "result_label": "Leads",
+              "result_value": 1,
+              "cost_per_result": 1827.85,
+              "flagged": false
+            },
+            {
+              "name": "ADS 2 - OFERT 2 - C1 -H1 - 24/06 - Copia",
+              "spend": 0.75,
+              "result_label": "Leads",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            }
+          ],
+          "flagged_count": 1
+        },
+        {
+          "campaign_id": "120248282976990329",
+          "name": "PR MAR - CP - LUMINARIAS - FORM - ABO - 22/6/26",
+          "result_label": "Leads",
+          "result_value": 90,
+          "spend": 102553.33,
+          "ads": [
+            {
+              "name": "AD 1 - ORGÁNICO - FORM - NOVATERRA - SIN INTERESES -25+65 - Copia",
+              "spend": 30126.98,
+              "result_label": "Leads",
+              "result_value": 50,
+              "cost_per_result": 602.54,
+              "flagged": false
+            },
+            {
+              "name": "AD 1 - ORGÁNICO - FORM - NOVATERRA - SIN INTERESES -25+65",
+              "spend": 17298.82,
+              "result_label": "Leads",
+              "result_value": 11,
+              "cost_per_result": 1572.62,
+              "flagged": false
+            },
+            {
+              "name": "AD 2 - ESTÁTICA- FORM - NOVAFIBRA-",
+              "spend": 17000.18,
+              "result_label": "Leads",
+              "result_value": 5,
+              "cost_per_result": 3400.04,
+              "flagged": true
+            },
+            {
+              "name": "AD 4 - ESTÁTICA -C1-H1- +INFO- FORM - ULTRALITE",
+              "spend": 13580.02,
+              "result_label": "Leads",
+              "result_value": 8,
+              "cost_per_result": 1697.5,
+              "flagged": false
+            },
+            {
+              "name": "AD 1 - REEL -C1-H1- +INFO- FORM - ULTRALITE",
+              "spend": 11898.12,
+              "result_label": "Leads",
+              "result_value": 6,
+              "cost_per_result": 1983.02,
+              "flagged": true
+            },
+            {
+              "name": "AD 3 - ESTÁTICA -C1-H1- +INFO- FORM - ULTRALITE",
+              "spend": 3695.74,
+              "result_label": "Leads",
+              "result_value": 2,
+              "cost_per_result": 1847.87,
+              "flagged": false
+            },
+            {
+              "name": "AD 3 - ESTÁTICA- FORM - NOVAFIBRA-junio",
+              "spend": 1606.06,
+              "result_label": "Leads",
+              "result_value": 1,
+              "cost_per_result": 1606.06,
+              "flagged": false
+            },
+            {
+              "name": "AD 2 - REEL - FORM - B2C",
+              "spend": 1593.74,
+              "result_label": "Leads",
+              "result_value": 4,
+              "cost_per_result": 398.44,
+              "flagged": false
+            },
+            {
+              "name": "AD 3 - REEL - FORM - B2C",
+              "spend": 62.0,
+              "result_label": "Leads",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            }
+          ],
+          "flagged_count": 3
+        },
+        {
+          "campaign_id": "120244719113550329",
+          "name": "PR MAR -  Interacción [seguidores FB]- MAYO",
+          "result_label": "Conversaciones de WhatsApp",
+          "result_value": 0,
+          "spend": 9354.12,
+          "ads": [
+            {
+              "name": "8 ADS - ORGANICO - 26/5/26",
+              "spend": 8889.1,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "3 ADS - ORGANICO - 6/5/26",
+              "spend": 174.99,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "6 ADS - ORGANICO - 13/5/26",
+              "spend": 75.07,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            }
+          ],
+          "flagged_count": 3
+        },
+        {
+          "campaign_id": "120241683445980329",
+          "name": "PR MAR- BUSQUEDA DE TRABAJO - Interacción",
+          "result_label": "Conversaciones de WhatsApp",
+          "result_value": 46,
+          "spend": 12992.42,
+          "ads": [
+            {
+              "name": "ADS 2 - C3- nueva convocatoria",
+              "spend": 10974.01,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 39,
+              "cost_per_result": 281.38,
+              "flagged": false
+            },
+            {
+              "name": "ADS 2 - C3- nueva convocatoria - Copia",
+              "spend": 2018.41,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 7,
+              "cost_per_result": 288.34,
+              "flagged": true
+            }
+          ],
+          "flagged_count": 1
+        }
+      ],
+      "avg_cost_per_result": {
+        "Leads": 1871.77,
+        "Conversaciones de WhatsApp": 282.44
+      },
+      "reach": 4397,
+      "frequency": 1.7,
+      "unique_ctr": 3.62,
+      "top_age": "35-44",
+      "top_platform": "Facebook",
+      "video_avg_watch_seconds": 3,
+      "purchases": 0,
+      "roas": null,
+      "purchase_value": null,
+      "age_breakdown": [
+        {
+          "label": "35-44",
+          "reach": 1202
+        },
+        {
+          "label": "45-54",
+          "reach": 1119
+        },
+        {
+          "label": "25-34",
+          "reach": 884
+        },
+        {
+          "label": "55-64",
+          "reach": 640
+        },
+        {
+          "label": "65+",
+          "reach": 327
+        },
+        {
+          "label": "18-24",
+          "reach": 258
+        }
+      ],
+      "platform_breakdown": [
+        {
+          "label": "Facebook",
+          "reach": 2549
+        },
+        {
+          "label": "Instagram",
+          "reach": 2016
+        }
+      ],
+      "monthly_trend": [
+        {
+          "month": "Feb",
+          "cost": 360.93
+        },
+        {
+          "month": "Mar",
+          "cost": 1203.12
+        },
+        {
+          "month": "Abr",
+          "cost": 3161.2
+        },
+        {
+          "month": "May",
+          "cost": 2709.07
+        },
+        {
+          "month": "Jun",
+          "cost": 1924.51
+        }
+      ]
+    },
+    {
+      "name": "Gulas2024",
+      "currency": "ARS",
+      "primary_campaign": "PR MAR - Interacción WhatsApp",
+      "spend": 20859.61,
+      "result_label": "Conversaciones de WhatsApp",
+      "result_value": 14,
+      "secondary_results": [],
+      "cost_per_result": 1489.97,
+      "campaigns": [
+        {
+          "campaign_id": "120242370223820662",
+          "name": "PR MAR - INTERACCIÓN - WHATSAPP",
+          "result_label": "Conversaciones de WhatsApp",
+          "result_value": 14,
+          "spend": 20859.61,
+          "ads": [
+            {
+              "name": "ads 7- promo mediodia -5/6/26",
+              "spend": 10455.44,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 9,
+              "cost_per_result": 1161.72,
+              "flagged": true
+            },
+            {
+              "name": "ads 2 -HAMBURGUESA - 21/5/26",
+              "spend": 5833.9,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 5,
+              "cost_per_result": 1166.78,
+              "flagged": true
+            },
+            {
+              "name": "ads 6 -promo mediodia-5/6/26",
+              "spend": 4648.5,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 1,
+              "cost_per_result": 4648.5,
+              "flagged": true
+            },
+            {
+              "name": "ads 8-reel organico",
+              "spend": 143.55,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            }
+          ],
+          "flagged_count": 4
+        }
+      ],
+      "avg_cost_per_result": {
+        "Conversaciones de WhatsApp": 600.0
+      },
+      "reach": 3669,
+      "frequency": 3.16,
+      "unique_ctr": 3.13,
+      "top_age": null,
+      "top_platform": null,
+      "video_avg_watch_seconds": 2,
+      "purchases": 0,
+      "roas": null,
+      "purchase_value": null,
+      "age_breakdown": [
+        {
+          "label": "25-34",
+          "reach": 1161
+        },
+        {
+          "label": "35-44",
+          "reach": 749
+        },
+        {
+          "label": "18-24",
+          "reach": 741
+        },
+        {
+          "label": "45-54",
+          "reach": 525
+        },
+        {
+          "label": "55-64",
+          "reach": 400
+        },
+        {
+          "label": "65+",
+          "reach": 340
+        }
+      ],
+      "platform_breakdown": [
+        {
+          "label": "Facebook",
+          "reach": 1556
+        },
+        {
+          "label": "Whatsapp",
+          "reach": 1470
+        },
+        {
+          "label": "Instagram",
+          "reach": 1117
+        }
+      ]
+    },
+    {
+      "name": "Estrella Medical Center Doral",
+      "currency": "USD",
+      "primary_campaign": "MV - La - COLD - LG - Terapia Física - $50 - ABO 18/02/26",
+      "spend": 3311.91,
+      "result_label": "Leads",
+      "result_value": 280,
+      "secondary_results": [
+        {
+          "label": "Conversaciones de WhatsApp",
+          "value": 1
+        }
+      ],
+      "cost_per_result": 11.83,
+      "campaigns": [
+        {
+          "campaign_id": "120238447332370259",
+          "name": "MV - La- COLD - LG - Terapia Física- $50 - ABO 18/02/26",
+          "result_label": "Leads",
+          "result_value": 32,
+          "spend": 343.08,
+          "ads": [
+            {
+              "name": "ADS 21 -VIDEO AI- C1- H1- CTA +más inf -  27/4/26",
+              "spend": 345.94,
+              "result_label": "Leads",
+              "result_value": 33,
+              "cost_per_result": 10.48,
+              "flagged": false
+            },
+            {
+              "name": "ADS 15 -ESTÁTICA- C1- H1- CTA +más inf -  17/4/26",
+              "spend": 3.23,
+              "result_label": "Leads",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            }
+          ],
+          "flagged_count": 1,
+          "benchmark_cost_per_result": 13.51,
+          "monthly_trend": [
+            {
+              "month": "Feb",
+              "cost": 7.95
+            },
+            {
+              "month": "Mar",
+              "cost": 19.72
+            },
+            {
+              "month": "Abr",
+              "cost": 14.81
+            },
+            {
+              "month": "May",
+              "cost": 10.74
+            },
+            {
+              "month": "Jun",
+              "cost": 14.34
+            }
+          ]
+        },
+        {
+          "campaign_id": "120240324613130259",
+          "name": "PR MAR -Interacción [SEGUIDORES] FB - CBO - $10 diarios - Abril 2026",
+          "result_label": "Conversaciones de WhatsApp",
+          "result_value": 0,
+          "spend": 68.47,
+          "ads": [
+            {
+              "name": "14- orgánico -23/6",
+              "spend": 67.2,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "13- orgánico -23/6",
+              "spend": 1.27,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            }
+          ],
+          "flagged_count": 2
+        },
+        {
+          "campaign_id": "120239333847120259",
+          "name": "MV MAR - SEGUIDORES IG -ABO - $10 DIARIOS",
+          "result_label": "Conversaciones de WhatsApp",
+          "result_value": 1,
+          "spend": 71.69,
+          "ads": [
+            {
+              "name": "27 ADS ORGANICO - 23/6",
+              "spend": 63.63,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 1,
+              "cost_per_result": 63.63,
+              "flagged": false
+            },
+            {
+              "name": "26 ADS ORGANICO - 23/6",
+              "spend": 8.06,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            }
+          ],
+          "flagged_count": 1
+        },
+        {
+          "campaign_id": "120237392469930259",
+          "name": "MV - La- COLD - LG - TRIPLE OFERTA - $300 - ABO 21/01/2026",
+          "result_label": "Leads",
+          "result_value": 248,
+          "spend": 2828.67,
+          "ads": [
+            {
+              "name": "ADS 20 - VIDEO - C1- H1- CTA +info -28/5/26 - Copia",
+              "spend": 724.6,
+              "result_label": "Leads",
+              "result_value": 92,
+              "cost_per_result": 7.88,
+              "flagged": false
+            },
+            {
+              "name": "ADS 3 - Ambetter - VIDEO AI- C1- H1- CTA +info - 18/6/26 - Copia",
+              "spend": 476.26,
+              "result_label": "Leads",
+              "result_value": 23,
+              "cost_per_result": 20.71,
+              "flagged": true
+            },
+            {
+              "name": "ADS 17 - front desk - C1- H1- CTA +info -23/4 - Copia",
+              "spend": 411.87,
+              "result_label": "Leads",
+              "result_value": 49,
+              "cost_per_result": 8.41,
+              "flagged": true
+            },
+            {
+              "name": "ADS 20 - VIDEO - C1- H1- CTA +info -28/5/26",
+              "spend": 400.15,
+              "result_label": "Leads",
+              "result_value": 39,
+              "cost_per_result": 10.26,
+              "flagged": true
+            },
+            {
+              "name": "ADS 22 - VIDEO - C1- H1- CTA +info -25/6/26",
+              "spend": 322.55,
+              "result_label": "Leads",
+              "result_value": 18,
+              "cost_per_result": 17.92,
+              "flagged": true
+            },
+            {
+              "name": "ADS 23 - VIDEO - C1- H1- CTA +info -25/6ia",
+              "spend": 255.35,
+              "result_label": "Leads",
+              "result_value": 17,
+              "cost_per_result": 15.02,
+              "flagged": true
+            },
+            {
+              "name": "ADS 4 - Ambetter - VIDEO AI- C1- H1- CTA +info -19/06/26",
+              "spend": 222.63,
+              "result_label": "Leads",
+              "result_value": 10,
+              "cost_per_result": 22.26,
+              "flagged": true
+            },
+            {
+              "name": "ADS 7 bis- VIDEO - C1- H1- CTA +info -25/3 - Copia",
+              "spend": 14.97,
+              "result_label": "Leads",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "ADS 7 bis- VIDEO - C1- H1- CTA +info -25/3 - Copia",
+              "spend": 0.29,
+              "result_label": "Leads",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            }
+          ],
+          "flagged_count": 8,
+          "benchmark_cost_per_result": 8.05,
+          "monthly_trend": [
+            {
+              "month": "Feb",
+              "cost": 5.63
+            },
+            {
+              "month": "Mar",
+              "cost": 9.68
+            },
+            {
+              "month": "Abr",
+              "cost": 9.3
+            },
+            {
+              "month": "May",
+              "cost": 8.2
+            },
+            {
+              "month": "Jun",
+              "cost": 7.48
+            }
+          ]
+        }
+      ],
+      "avg_cost_per_result": {
+        "Leads": 11.24,
+        "Conversaciones de WhatsApp": 63.63
+      },
+      "reach": 7270,
+      "frequency": 1.32,
+      "unique_ctr": 2.13,
+      "top_age": null,
+      "top_platform": null,
+      "video_avg_watch_seconds": 4,
+      "purchases": 0,
+      "roas": null,
+      "purchase_value": null,
+      "age_breakdown": [
+        {
+          "label": "55-64",
+          "reach": 3389
+        },
+        {
+          "label": "45-54",
+          "reach": 2726
+        },
+        {
+          "label": "35-44",
+          "reach": 1516
+        }
+      ],
+      "platform_breakdown": [
+        {
+          "label": "Instagram",
+          "reach": 3941
+        },
+        {
+          "label": "Facebook",
+          "reach": 3794
+        }
+      ]
+    },
+    {
+      "name": "Planisferio Asunción",
+      "currency": "ARS",
+      "primary_campaign": "PR MAR - CP - FORM - CBO - $30.000",
+      "spend": 163761.51,
+      "result_label": "Leads",
+      "result_value": 102,
+      "secondary_results": [],
+      "cost_per_result": 1605.51,
+      "campaigns": [
+        {
+          "campaign_id": "120247610835230315",
+          "name": "PR MAR - CP - FORM -  CBO - $30.000",
+          "result_label": "Leads",
+          "result_value": 102,
+          "spend": 163761.51,
+          "ads": [
+            {
+              "name": "ADS 22- c1 -  Maragogi- formulario -29/6/26 - Copia",
+              "spend": 95294.47,
+              "result_label": "Leads",
+              "result_value": 56,
+              "cost_per_result": 1701.69,
+              "flagged": true
+            },
+            {
+              "name": "ADS 22- c1 -  Maragogi- formulario -29/6/26",
+              "spend": 22648.85,
+              "result_label": "Leads",
+              "result_value": 11,
+              "cost_per_result": 2058.99,
+              "flagged": true
+            },
+            {
+              "name": "ADS 23- c1 - Buzios - formulario -29/6/26 - Copia",
+              "spend": 4613.8,
+              "result_label": "Leads",
+              "result_value": 4,
+              "cost_per_result": 1153.45,
+              "flagged": false
+            },
+            {
+              "name": "ADS 21 - c1 - Europa - formulario - 29/6/26 - Copia",
+              "spend": 3097.72,
+              "result_label": "Leads",
+              "result_value": 1,
+              "cost_per_result": 3097.72,
+              "flagged": true
+            },
+            {
+              "name": "ADS 22- c1 -  Maragogi- formulario -29/6/26 - Copia",
+              "spend": 2406.73,
+              "result_label": "Leads",
+              "result_value": 1,
+              "cost_per_result": 2406.73,
+              "flagged": true
+            },
+            {
+              "name": "ADS 25- c1 - Cartagena- formulario -29/6/26 - Copia",
+              "spend": 2366.71,
+              "result_label": "Leads",
+              "result_value": 1,
+              "cost_per_result": 2366.71,
+              "flagged": true
+            },
+            {
+              "name": "ADS 23- c1 - Buzios - formulario -29/6/26",
+              "spend": 1597.6,
+              "result_label": "Leads",
+              "result_value": 1,
+              "cost_per_result": 1597.6,
+              "flagged": true
+            },
+            {
+              "name": "ADS 25- c1 - Cartagena- formulario -29/6/26",
+              "spend": 1536.96,
+              "result_label": "Leads",
+              "result_value": 3,
+              "cost_per_result": 512.32,
+              "flagged": false
+            },
+            {
+              "name": "ADS 21 - c1 - Europa - formulario - 29/6/26",
+              "spend": 1059.66,
+              "result_label": "Leads",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "ADS 24- c1 -Puerto Plata - formulario -29/6/26 - Copia",
+              "spend": 400.52,
+              "result_label": "Leads",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "ADS 24- c1 -Puerto Plata - formulario -29/6/26",
+              "spend": 140.7,
+              "result_label": "Leads",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "ADS 25- c1 - Cartagena- formulario -29/6/26 - Copia",
+              "spend": 86.05,
+              "result_label": "Leads",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "ADS 21 - c1 - Europa - formulario - 29/6/26 - Copia",
+              "spend": 47.63,
+              "result_label": "Leads",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "ADS 23- c1 - Buzios - formulario -29/6/26 - Copia",
+              "spend": 39.55,
+              "result_label": "Leads",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            },
+            {
+              "name": "ADS 24- c1 -Puerto Plata - formulario -29/6/26 - Copia",
+              "spend": 0.92,
+              "result_label": "Leads",
+              "result_value": 0,
+              "cost_per_result": null,
+              "flagged": true
+            }
+          ],
+          "flagged_count": 13
+        }
+      ],
+      "avg_cost_per_result": {
+        "Leads": 1531.2
+      },
+      "reach": 18291,
+      "frequency": 1.71,
+      "unique_ctr": 3.12,
+      "top_age": null,
+      "top_platform": null,
+      "video_avg_watch_seconds": 4,
+      "purchases": 0,
+      "roas": null,
+      "purchase_value": null,
+      "age_breakdown": [
+        {
+          "label": "45-54",
+          "reach": 4489
+        },
+        {
+          "label": "35-44",
+          "reach": 3969
+        },
+        {
+          "label": "25-34",
+          "reach": 3252
+        },
+        {
+          "label": "55-64",
+          "reach": 2764
+        },
+        {
+          "label": "65+",
+          "reach": 1837
+        },
+        {
+          "label": "18-24",
+          "reach": 1185
+        }
+      ],
+      "platform_breakdown": [
+        {
+          "label": "Instagram",
+          "reach": 12397
+        },
+        {
+          "label": "Facebook",
+          "reach": 5869
+        }
+      ],
+      "monthly_trend": [
+        {
+          "month": "Feb",
+          "cost": 1019.5
+        },
+        {
+          "month": "Mar",
+          "cost": 1428.0
+        },
+        {
+          "month": "Abr",
+          "cost": 1809.0
+        },
+        {
+          "month": "May",
+          "cost": 1990.0
+        },
+        {
+          "month": "Jun",
+          "cost": 1408.49
+        }
+      ]
+    },
+    {
+      "name": "FAA Pool Repair Remodeling",
+      "currency": "USD",
+      "primary_campaign": "MV - La - Cold - Pool - ABO - 01/16/.25",
+      "spend": 548.95,
+      "result_label": "Conversaciones de WhatsApp",
+      "result_value": 61,
+      "secondary_results": [],
+      "cost_per_result": 9.0,
+      "campaigns": [
+        {
+          "campaign_id": "120215036006490313",
+          "name": "MV - La - Cold - Pool- ABO - 01/16/.25",
+          "result_label": "Conversaciones de WhatsApp",
+          "result_value": 61,
+          "spend": 548.95,
+          "ads": [
+            {
+              "name": "ADS 8 - Video - ESPAÑOL - C4 - H1 - CTA +Info -26/5",
+              "spend": 458.05,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 51,
+              "cost_per_result": 8.98,
+              "flagged": false
+            },
+            {
+              "name": "ADS 12 - Video - ESPAÑOL - C4 - H1 - CTA +Info -30/6",
+              "spend": 66.98,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 6,
+              "cost_per_result": 11.16,
+              "flagged": false
+            },
+            {
+              "name": "ADS 11 - Video - ESPAÑOL - C4 - H1 - CTA +Info -30/6",
+              "spend": 18.77,
+              "result_label": "Conversaciones de WhatsApp",
+              "result_value": 2,
+              "cost_per_result": 9.38,
+              "flagged": false
+            }
+          ],
+          "flagged_count": 0
+        }
+      ],
+      "avg_cost_per_result": {
+        "Conversaciones de WhatsApp": 11.74
+      },
+      "reach": 19038,
+      "frequency": 1.48,
+      "unique_ctr": 1.69,
+      "top_age": null,
+      "top_platform": null,
+      "video_avg_watch_seconds": 4,
+      "purchases": 0,
+      "roas": null,
+      "purchase_value": null,
+      "age_breakdown": [
+        {
+          "label": "45-54",
+          "reach": 7300
+        },
+        {
+          "label": "55-64",
+          "reach": 6976
+        },
+        {
+          "label": "35-44",
+          "reach": 4086
+        },
+        {
+          "label": "25-34",
+          "reach": 720
+        }
+      ],
+      "platform_breakdown": [
+        {
+          "label": "Instagram",
+          "reach": 10050
+        },
+        {
+          "label": "Facebook",
+          "reach": 10019
+        },
+        {
+          "label": "Unknown",
+          "reach": 25
+        }
+      ],
+      "monthly_trend": [
+        {
+          "month": "Feb",
+          "cost": 12.35
+        },
+        {
+          "month": "Mar",
+          "cost": 11.88
+        },
+        {
+          "month": "Abr",
+          "cost": 15.93
+        },
+        {
+          "month": "May",
+          "cost": 10.77
+        },
+        {
+          "month": "Jun",
+          "cost": 7.77
+        }
+      ]
+    }
+  ]
+}
